@@ -1,0 +1,13 @@
+# ไฟล์ Database (ไม่ควรเอาขึ้น เพราะข้อมูลจะทับกัน)
+db.sqlite3
+
+# โฟลเดอร์ Virtual Environment (ห้ามเอาขึ้นเด็ดขาด!)
+venv/
+env/
+
+# ไฟล์ขยะของ Python
+__pycache__/
+*.pyc
+
+# ไฟล์ Setting ส่วนตัว (ถ้ามี)
+.env

@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>Hello Django</title>
+    </head>
+    <body>
+        <h1>Welcome to my site</h1>
+        <form method="POST" action="/lists/{{ list.id }}/add_item">
+        <input name="item_text" id="id_new_item" placeholder="Enter a to-do item" />
+        {% csrf_token %}
+        <table id="id_list_table">
+            {% for item in list.item_set.all %}
+                <tr><td>{{ forloop.counter }}: {{ item.text }}</td></tr>
+            {% endfor %}
+        </table>
+        </form>
+        <p>Created by: Anupong Pongpisitsan</p>
+    </body>
+</html>
